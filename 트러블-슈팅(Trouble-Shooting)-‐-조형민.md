@@ -10,7 +10,28 @@
 2. **환경 확인 및 시도**
     - useModal.js 라는 파일에서 에러가 발생했었다.
 ```js
-const ModalComponent = (directProps) => {
+import { useState } from 'react';
+
+import { useCloseModal } from './useCloseModal';
+
+const useModal = () => {
+  const [Modal, setModal] = useState(null);
+
+  const [ModalInfo, setModalInfo] = useState({
+    closeModalCallback: null,
+  });
+
+  const { isModalOpen, modalRef, toggleModal } = useCloseModal();
+
+  const closeModal = (closeModalCallback) => {
+    toggleModal();
+
+   ...
+
+  /**
+   * toggleAndSetModal에서 담은 ModalComponent
+   */
+  const ModalComponent = (directProps) => {
     const validProps = {};
 
     Object.keys(ModalInfo).forEach((key) => {
@@ -25,10 +46,16 @@ const ModalComponent = (directProps) => {
     }
 
     if (!Modal) throw new Error('ModalComponent property should be passed to toggleAndSetModal function');
-
-// 🚨 문제의 부분
+    
+    // 🚨 문제의 부분
     return <Modal modalRef={modalRef} closeModal={() => closeModal(ModalInfo.closeModalCallback)} {...validProps} />;
   };
+
+  return { isModalOpen, toggleAndSetModal, ModalInfo, ModalComponent };
+};
+
+export { useModal };
+
 ```
 처음에는 문법의 문제인 줄 알고 코드를 다시 살펴봤다.
 
