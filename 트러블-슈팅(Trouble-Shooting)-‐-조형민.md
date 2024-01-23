@@ -5,7 +5,7 @@
     - `Uncaught SyntaxError: Unexpected token '<'`에러
     - 브라우저가 jsx문법을 이해하지 못하는 문제
 
-2. **환경 확인**
+2. **환경 확인 및 시도**
     - useModal.js 라는 파일에서 에러가 발생했었다.
 ```js
 const ModalComponent = (directProps) => {
@@ -28,6 +28,7 @@ const ModalComponent = (directProps) => {
     return <Modal modalRef={modalRef} closeModal={() => closeModal(ModalInfo.closeModalCallback)} {...validProps} />;
   };
 ```
+처음에는 문법의 문제인 줄 알고 코드를 다시 살펴봤다.
 
 ## 일반적인 문제와 해결 방법
 - **해결:**
