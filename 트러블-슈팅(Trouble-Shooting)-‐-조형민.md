@@ -1,5 +1,7 @@
 # 트러블슈팅
-## 문제 해결을 위한 기본 단계
+
+## `Uncaught SyntaxError: Unexpected token '<'`에러
+### 문제 해결을 위한 기본 단계
 
 1. **문제 파악**
     - `Uncaught SyntaxError: Unexpected token '<'`에러
@@ -30,6 +32,6 @@ const ModalComponent = (directProps) => {
 ```
 처음에는 문법의 문제인 줄 알고 코드를 다시 살펴봤다.
 
-## 일반적인 문제와 해결 방법
+### 일반적인 문제와 해결 방법
 - **해결:**
 브라우저가 해당 jsx 문법을 이해하지 못한 것인데, 이 때 파일 확장자명을 `js`에서 `jsx`로 변경시켜서 리액트 컴포넌트 문법이라는 것을 인식시켜서 해결할 수 있었다.
