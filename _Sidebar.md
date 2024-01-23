@@ -12,7 +12,7 @@
   <ul>
     <li>
       <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85(Trouble-Shooting)-%E2%80%90- 
-     %EC%A1%B0%ED%98%95%EB%AF%BC">jsx 에러</a>
+     %EC%A1%B0%ED%98%95%EB%AF%BC](https://github.com/Team8-Open-Mind/OpenMind/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85(Trouble-Shooting)-%E2%80%90-%EC%A1%B0%ED%98%95%EB%AF%BC">jsx 에러</a>
     </li>
   </ul>
 </details>
