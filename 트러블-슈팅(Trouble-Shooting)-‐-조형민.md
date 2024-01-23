@@ -1,6 +1,6 @@
 # 트러블슈팅
 
-## `Uncaught SyntaxError: Unexpected token '<'`에러
+## 1\. `Uncaught SyntaxError: Unexpected token '<'`에러
 ### 문제 해결을 위한 기본 단계
 
 1. **문제 파악**
