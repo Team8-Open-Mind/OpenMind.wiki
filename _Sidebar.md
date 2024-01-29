@@ -1,4 +1,9 @@
 ### 💁🏼‍♀️ 8팀 소개
+<ul>
+ <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/8%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C">팀원을 소개합니다.</a>
+ </li>
+</ul>
 ### ☘️ 프로젝트 개요
 ### 📝 팀회의 기록
 ### ❗️ 트러블 슈팅
