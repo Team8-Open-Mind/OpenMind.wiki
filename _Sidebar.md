@@ -15,6 +15,13 @@
 
 ### 📝 팀회의 기록
 
+### 🎀 UI/기획 개선 사항 
+
+<ul>
+ <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/UI-%EA%B8%B0%ED%9A%8D-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD">UI/기획 개선 사항 </a>
+ </li>
+</ul>
 
 ### ❗️ 트러블 슈팅
 
