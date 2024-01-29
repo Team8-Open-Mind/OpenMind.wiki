@@ -43,6 +43,9 @@
     <li>
       <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85(Trouble-Shooting)-%E2%80%90-%EC%A1%B0%ED%98%95%EB%AF%BC">Uncaught SyntaxError: Unexpected token '<' 에러</a>
     </li>
+    <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85(Trouble-Shooting)-%E2%80%90-%EC%A1%B0%ED%98%95%EB%AF%BC#2-%ED%8C%8C%EC%9D%BC-%EB%8C%80%EC%86%8C%EB%AC%B8%EC%9E%90-%ED%8F%B4%EB%8D%94-%EB%8C%80%EC%86%8C%EB%AC%B8%EC%9E%90-%EB%B3%80%EA%B2%BD-%EC%8B%9C-%EC%83%9D%EA%B8%B0%EB%8A%94-%EB%B0%B0%ED%8F%AC-%EB%AC%B8%EC%A0%9C">git 폴더 대소문자 배포 이슈</a>
+    </li>
   </ul>
 </details>
 
