@@ -7,7 +7,14 @@
 
 ### ☘️ 프로젝트 개요
 
+<ul>
+ <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94">프로젝트 개요</a>
+ </li>
+</ul>
+
 ### 📝 팀회의 기록
+
 
 ### ❗️ 트러블 슈팅
 
