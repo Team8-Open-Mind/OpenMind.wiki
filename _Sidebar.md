@@ -23,6 +23,14 @@
  </li>
 </ul>
 
+### 🌈 팀 회고
+
+<ul>
+ <li>
+      <a href="https://www.figma.com/file/efSzxcVhfDMcC8qBaNTsBv/8%ED%8C%80-kpt-%ED%9A%8C%EA%B3%A0?type=whiteboard&node-id=1%3A82&t=VO67C3qyM1vyhOtO-1">팀 회고 피그잼 바로가기</a>
+ </li>
+</ul>
+
 ### ❗️ 트러블 슈팅
 
 <details>
