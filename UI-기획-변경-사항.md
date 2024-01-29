@@ -29,7 +29,7 @@
 - 배경색과는 다르되, 카드보다 눈에 띄어서는 안된다. 따라서 border를 지우고 배경색으로 배경과 구별할 수 있도록 디자인.
 - 화살표를 넣어서 다른 페이지로 이동하는 것이 아닌, 다음 페이지로 이동한다는 것을 알기쉽게 디자인.
 
-## 카드가 없을 경우 보여주는 화면
+### 카드가 없을 경우 보여주는 화면
 
 <img width="661" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/a575abe0-dbc7-4647-8429-675b44a67918">
 
@@ -48,7 +48,7 @@
 
 ---
 
-# post/answer페이지
+## post/answer페이지
 
 ### 결과물
 
@@ -60,7 +60,7 @@
 
 하단
 
-## 상단 프로필영역
+### 상단 프로필영역
 
 <img width="313" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/361cb43b-0468-4964-a5cc-2dd36624b13b">
 
