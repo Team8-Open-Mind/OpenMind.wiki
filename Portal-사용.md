@@ -20,7 +20,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
   </React.StrictMode>,
 );
 ```
-원래 리액트는 index.html 파일의 root div를 기점으로 그곳에 컴포넌트를 집어넣으면서 갈아끼우는 형태이다.
+원래 리액트는 위처럼 index.html 파일의 root div를 기점으로 그곳에 컴포넌트를 집어넣으면서 갈아끼우는 형태이다.
 
 ```jsx
 import ReactDOM from 'react-dom';
