@@ -13,6 +13,13 @@
  </li>
 </ul>
 
+### ✨ 주요 기능
+<ul>
+ <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%EC%8A%A4%ED%94%84%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A1%9C-%EC%95%84%EC%9D%B4%EC%BD%98-%EB%A7%8C%EB%93%A4%EA%B8%B0">스프라이트 이미지로 아이콘 만들기</a>
+ </li>
+</ul>
+
 ### 📝 팀회의 기록
 
 ### 🎀 UI/기획 개선 사항 
