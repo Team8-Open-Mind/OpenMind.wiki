@@ -22,6 +22,12 @@
 
 ### 📝 팀회의 기록
 
+<ul>
+ <li>
+      <a href="https://elfin-squirrel-af2.notion.site/034dfebbf8b048ee95dfa117f43102e0?v=5694f871ffba4834b1a12b678418a816&pvs=4">회의록 노션 바로가기</a>
+ </li>
+</ul>
+
 ### 🎀 UI/기획 개선 사항 
 
 <ul>
