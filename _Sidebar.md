@@ -25,6 +25,9 @@
       <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/Portal-%EC%82%AC%EC%9A%A9">Portal</a>
  </li>
  <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/lazy,--suspense-%ED%99%9C%EC%9A%A9">lazy, suspense 활용</a>
+ </li>
+ <li>
       <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%9B%85-%EB%AA%A9%EB%A1%9D-%EC%A0%95%EB%A6%AC%ED%95%B4%EB%B3%B4%EC%95%98%EB%8B%A4.">커스텀 훅</a>
  </li>
  <li>
