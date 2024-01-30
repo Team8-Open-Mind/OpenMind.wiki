@@ -16,6 +16,18 @@
 ### ✨ 주요 기능
 <ul>
  <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98">페이지네이션</a>
+ </li>
+ <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4">무한 스크롤</a>
+ </li>
+ <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/Portal-%EC%82%AC%EC%9A%A9">Portal</a>
+ </li>
+ <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%9B%85-%EB%AA%A9%EB%A1%9D-%EC%A0%95%EB%A6%AC%ED%95%B4%EB%B3%B4%EC%95%98%EB%8B%A4.">커스텀 훅</a>
+ </li>
+ <li>
       <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/%EC%8A%A4%ED%94%84%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A1%9C-%EC%95%84%EC%9D%B4%EC%BD%98-%EB%A7%8C%EB%93%A4%EA%B8%B0">스프라이트 이미지로 아이콘 만들기</a>
  </li>
 </ul>
