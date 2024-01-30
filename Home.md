@@ -1,1 +1,1 @@
-Welcome to the OpenMind wiki!
+여기가 HOME
