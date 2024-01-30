@@ -40,7 +40,7 @@
   <summary>권지민</summary>
   <ul>
     <li>
-      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/styled-component%EC%99%80-transient-props">transient props의 사용</a>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/styled-component%EC%99%80-transient-props">transient props 에러</a>
     </li>
   </ul>
 </details>
