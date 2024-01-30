@@ -21,10 +21,16 @@
 </ul>
 
 ### ❗️ 트러블 슈팅
+
 <ul>
  <li>
 <details>
   <summary>권지민</summary>
+  <ul>
+    <li>
+      <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/styled-component%EC%99%80-transient-props">transient props의 사용</a>
+    </li>
+  </ul>
 </details>
  </li>
  <li>
