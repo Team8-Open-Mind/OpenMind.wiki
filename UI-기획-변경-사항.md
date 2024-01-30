@@ -54,21 +54,19 @@
 
 <img width="313" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/f101c583-3363-4880-863e-d2c1f7a1a729">
 
-상단
+
 
 <img width="306" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/b50b202c-1cf9-46f5-b7fc-049060dbec14">
 
-하단
+상단 / 하단
 
 ### 상단 프로필영역
 
 <img width="313" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/361cb43b-0468-4964-a5cc-2dd36624b13b">
 
-변경 전
-
 <img width="317" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/b397287b-30ec-46d3-90ba-0a4e887e8272">
 
-변경 후
+변경 전 / 변경 후
 
 ### 변경점
 
@@ -95,11 +93,10 @@
 
 <img width="313" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/a7d147b0-64d3-4212-94bc-c0905b241f1e">
 
-변경 전
 
 <img width="313" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/a70e8ba1-be3f-46a0-862c-ee28adcab22b">
 
-변경 후
+변경 전 / 변경 후
 
 ### 변경점
 
