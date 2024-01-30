@@ -1,4 +1,4 @@
-# 🎀 styled component와 transient props
+# 🎀 styled component 오류 발생
 
 <img width="600" alt="image" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/a912ed24-0b9f-4668-a6ea-b49f38cde6fd">
 
@@ -28,7 +28,7 @@ const Toast = ({ closeModal, children }) => {
 Toast div라는 태그는 `show`라는 `attribute`를 가지고있지 않다.
 그래서 적절한 `attribute`에 대한 `props`가 아니기 때문에 오류가 발생한 것이다.
 
-### 해결 방법
+# 🎀 해결 방법
 
 ```js
 <StToast $show={show}>{children}</StToast>
