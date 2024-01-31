@@ -1,6 +1,3 @@
-아직 작성 중입니다~
-공식 문서 번역중...
-
 ## lazy에 대한 공식 문서의 설명
 `lazy` lets you defer loading component’s code until it is rendered for the first time.
 `lazy`는 해당 컴포넌트가 처음으로 렌더링 될 때까지 그 컴포넌트의 코드를 로드하는 것을 지연시킬 수 있게 해줍니다.
