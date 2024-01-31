@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <img width="400" src="https://github.com/Team8-Open-Mind/OpenMind/assets/134386378/601f1c47-2743-498e-86c4-b6178d0899f2" alt="logo"/>
 </div>
@@ -11,6 +13,10 @@
   🔗 <a href="https://github.com/Team8-Open-Mind/OpenMind/wiki/8%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C">팀원 소개 및 R&R 보러가기</a>
 </div>
 </br>
+
+<!--
+https://simpleicons.org/
+-->
 <div align="center">
   <img src="https://img.shields.io/badge/git-F05032?style=flat-square&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/javascript-F7DF1E?style=flat-square&logo=javascript&logoColor=white"/>
